@@ -1,0 +1,648 @@
+{
+  "entries": [
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZm5aaGZ2RldzSTJtSE9zU3JPWUwtejVsSHgtbW5CaGllRVNHYXg4MVo5T1RRazJjcWhvUW5HQ002cHFkREVQd1UtNVlVRzhweFFFeHFBYWhVM1hHT2tjVndCNGFoRWZ0U2lRQ3FsYW9vSlQwNEhsZVNXZW1pQlFTSHl3QmNULW1MVWt6MFNZOVVCMDNnTHpJOEhwdlByXzFWeGtKUjRSUEVtSHNnWldsWHZwb3dsNWlqVWMwZVpWMHY?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbGtCeUloTnptY2ZLT1lKMXQ3Z29PcE8yRE13cTJyMlUzdFlQRjhmaE5vMjFtcHM4dHZ6dUJ6Q1VLUGZaZDNDRWFwYjI3QjBvZDdQNlVyOWtUY3VpdjdCdnVPaU5OLWpRaHhvWkxFbnpuNEZ1ek9kUkdFOVNvRDhfZHJNS041bGtycmVxcnVhanVjNXNRbnJpS3pjX0Jxdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OUHVkY0w4dGQtVzI5RHY0NkFFN1pIaUUtb0VfM0xNSzR1UWR1TTNaTHB0T1haaW5mQVVPZGlhTklXdlc2WlBSbHo3b2duRGVYQzlac3lWOWxfYzhwWDJ0ekVwU0NLMk5wOVB5NTVkUUlzNllGQlphYU5B?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xNnpzNk5XVmt1Q1dTSGtjYUxGeXZlMVBfd0N4RXJFYW1FMFA0NGV4c2xqdW16QkY3UHBTNnlIclhqUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Mzd5aGdpd0RtMW9jaFBBN1F5ZEhNdFFMN3pITnpnZXE1cndYaVdoeU5zZ3JvREtHbnFlZUtUeWNUSk1xUEg2ei13N2FORXIyb2pib2cyUWJTNWl4TXhZNnIxTHZzTW10bndJYnZlOFlIdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQm15WFUyUG5vRjZ6NW14SEdrSnlEaVd2dWlpUUxmOUE0VG5RYk4yVi1QRkxwVFczeHcydDlUSS1KeC1ja19VbklRejA5bkNmQm5BQTMzVEROeHI0MjlsekZOSFdJS09EdmwxOXluWWJ1SDk0RUtfTlVWT2FfcjdwNVBXX1h5RlR6VER6aGI0MUh6VXo1WUM0Wk9QMGF4eHdIeEdfdVRabzRQMUQyaVZv?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUWlDOTBpNkZSeU5QbkhPbUdmb1NhblZ1dUNpZ0ZnS0JDdzJGVDkzVUdhbThYYmRCeTRndTExSFdwVXdsMUpFZ0c5SW9Templel94OG5kMm04RERSZkdRczJXTlptOVpiUUZtcl9xUGdUWERXVDNpYUFsdjVWdnl4MjVtOXJWdkdRM3hNNlVGU0RNWk5HRGJlZzlwTE5LMmxkNTVjdDAzbm1PQjVuYlhyejQ5TTV2RXNyNEh5ei1zSGpMQnNHejd2Q2pYZFNzUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY1ctaTdIMHhqMWVzQ0FHZVJVWFMteldVNG9TN3IzZlVGU1JvRlFGTnFQaFJxNnNJMTVULUdCRzFjV21RSl85TUNGaWpTUlFicWtBUTJZZ0x5STJMajRIT3BpUEhvd2hPYjhtMkFEX09DUWlUYWRSUmttMFp4eDM0S0ZET2NNSEFZamRHUXpMU1lUckR2bjdocFY5YUIzUmNoeTVBcER1blVaWXh3REpNeTNHVXhjdnI3TUNXTS1BSnVoR2tBVjI5WGRmMlBva1F1cjFTOGx2UjYzNVgyQmw5N2l3WnA5cFZyZDNtazI5dE0wcEZ0MkxpdWlR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmhDdmVaWHZzdWlUUloyUl9Ra1lMZ1ZvOF9BUWxLRmpOUU5Pa2ZHdVlzYzBURU9Ia2xaR3V1eEpVMzBIX1BLcFFHcGpfVHF3QUdYQWpOX0E1eXBSdU93eG16RV9hYWkteF9BLUxtNFAyNVlKWVd4a1dfc0ZUUG45VDQ1TjVPeXdNZ2lhbGliNGdfU0s5SjhuYVBTbmlFcVlkRUNlUHFYLUY?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UVElwS0dQRXM3YVlENURuRzl0VjRBZ2Z1emIzYzNaR3FDRGhWRGxqLTV6RjRiMjFfZGpRN1JmYkNreE40LWJTM1FiN1o5U0YyNzZSNldiWFpxWFF1NHo4SXFmR1VBVllkbmYwaXAwZTZ0R0h1ZFk2ONIBfkFVX3lxTFBxSHZCUWlrZG1rdFhEU2FfX0JRZHl6QWRWcVZ1aHNrMjFmTkVvUEVFU2t6ZGFTaVdUbndhWlBEbVNGUDJqWUlvN2xrNk1XMXJjeTRDWk5LZEJsM3owNjgwSjBNaGdLdDZIQnM0M3djV0JsTTgxMV9GeVJsMnJTdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQblJPQXZZSjF2QUlDWXFET25RdzJyYjMweDRpSDBHay1mVk9rMFFhcDZ3bVdwelFsMEhhWHVqbGdvSlp0czZIZkQ1ZzBZcUVoQlNhWjZxMzl6UWNSNlM0TWQ5YTFoUGg0NUhzOUVSTktNSVM4cnUzLTJDV2QwU0NfRnpaZVA1dXBGMFVnX2xlVElWOWdyQ19lZ1dvRi1ZZDRkbFpVYlUxRjFqSG5iRE9zSEx4TDkzeU1vVEw2Z0tXXzdMM2czR1RDU1BIR0I3bGpOY2dVdGNyUFpNQQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcG1Hd01lVUJIalhTLU5qNW51Z2JJN1U4MEJWa1hUdVZWMlppUW1aNGtDSDhBOUdtMjJqOG5veTVRVU1KRUt1ZjVpd0xMY1Bhc3VJTmFYZUYwZVFTSTRuMmJSMGtFaTJWcWJFU2J6bUxCOV93MXM1Q3pFT2VVOUF0d1gwVEZMVWpDclJCOWtvNzFTalcxY0Y4Tm8wYnIzWVZzaFFRQWlhU21CeHY0X1M4QWRZU0NZSmRGY2NIRnlVOVc2eFZnM3ZRT0NRdkQ5Wk45M2RCMnZTUEgzUUtJblRKUmZ3Y1FsdmljS3lfV2k0Q3M0M2o1aVA2U2dSMzBlWV96SFA40gGIAkFVX3lxTE1EaDkzWXY0QnNYSmpFUFp6dHdtN29ucjVmZm5oUDA1VGhPbEpuVThHeFlEQnhtbHZxUXk1R0k4N1Zfd2tXRGpYNTIxcE9IbEpyT28tVmZGUmp2Um9PUVBCbVY2NURYeUxPOWdmd21NZ0Q3dXYzbG1KWlFmaDg2Vnh5bmtQVVljNnhsREZNWVRlejZnMTlIbFpGUGJDMWx4OGZwbkQ4SW1ISF9DSnM1Q09Hbk5Lb1o0bjBPLW4tVWlCN00xR1FYYU1VQmIxeXVfZ3YyZ1Q0Rks3ZXFKQk1mTloxd2dwSGxmMk51Tk5pRmQyRm0zTFo0YXZfVzREUXdRZW5lUUQ2VkJRZA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5GV3RuNzVKc0ZkSENJR0ZSY3JhempMakt5eVdocWtpY0x5dHFKc0JHalpwaW1FMVNLRV91ZlZNOGpLcnhsZ2Fv?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE8tVUpYVTRPWng4d0VIVGxxZXNYS09nUlJuNW9Rd2ItcXFUTFh1eWJGZmNFRjVFM1JfMHB0X0hwRDN0b25f?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5neDB4UXV1UGpfSUdSWlRKblJhOXNiTFFRRzlfNjRIcWFOSUJPQUMwdDVDM0ZMYWtBT0dreG1vLVZXNWprWjc4RVpIQWp6MlpHM1pyZUhxaEVseUlLaGFRUVFaUHVCWUFGcmlHZTNDZklKVl9uR0FZ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3RJUlU5eUV5YkNyVmMxTUVyd2FYOUh4SE1IVXp1bm9RMlB0OHQxRFJjVG1tbU9hbXBLb1JQc3ZseVBzU2p2WThsR2s5bHlIM2xNSEZMeDBYaGhvT0RUV2Q2MTU1elByb1FaWVA2QlExN2hxWU1Fc2pwS0FYLUNCWG5uTHdlUk1nQ1FOT211UTFxYU5YOURMNE94aGp6NjAyZE1xeFM3NFFQck1Fb3d4T1lGUHRKTVVsMENLNktfckM?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTW5BY0kxVTlicmlwMXExYVJPQ3hrV2ZWcGxKRWo4T21fZWppX2tUbnJJSjVXNnNxN0puNHhtZFNMMU1oUUxVVkNKcDR2OUJpblRiX3NpV2VOZ0dkQ25zM2ZRclpZbEF2Zmc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/07/kora-security-launches-with-20m-to-build-and-run-ai-agents-for-security-teams/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUc2M2FOMGlrbHFXRkZMQm9TUUNEZFVfLWhBR1hFYk8zbG9YV2hlNTNVdFJmQzRFNGQ3NjZfcWtxbjZ1aklKMVVack82ZHkxQ05wLUlUUlZBZ0JvUWgwelhoMV9YX2FWNGJFYmhydDBPNTcyc2dqN2R1X2FKeGtweFhkUGlYQS1yVjdsTnQ0a2hkSEFkZkl6bVU3TlFEcnd1b2hN?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHAtbWs3U2NCSDZMemJVaFlFMldjclpIdmdDVDhHc2dDSmVvN1o2ckk3TmY0Q19sdkpnSDY1ZTU4TG1EWEd1RlQ0U25hOHNqTmJBZFEyM1A2dGVBTDlEWXRTX1BpOFNPZDg4bUpOOEdMQm8wcnhLYVlLUlh5dFBSZjEzUi1HNTF0OW5aVjc4WXFGa0lQaFBhcg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcVF2WmUtQUIxcERVQ2poR0JhMnZWaWRIU1BYaG51bzdCbEcxRk4yUFVZaS16ME5Ja093VFBsczEwSGZaSkl3UUpHTEtuT3QydzM1Sll4OER2MlFMM1VLUlpPTlQ0b05RbTk2am5WWDNtUGU1MWZ6QTlVd0RpV2F4bTV3b3N0Rks3M0NfZDRGdVBIVE5EVGNjSzZjZ05TTzd5R3NXMjhnOEFPUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEVrQkNERThsLWNyQzkzS1RGNmo4M0dUb2I3R2VaRHdDUTZTWmhhRlVSRS00bld4VEhjRWd6RzhBWjd1aDdjNDFPeWF2RVpveEljUzZqbmVVQ0dvVnNJemdHbDFkU2NlTzlFSVdaNUxweGExZTdRUFZpNy1EbmJNZm9LR3JEMWdXWFZya1drOElHRHJOWVlnaU9EaldfNHpFNVdJVHdn?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSU1GMHZORE1jUjhDRWVtZTNaemhod0RzUExEbkVURGRZNUtvUWdqc0RoQ2RlM0FtTXR2TWJFdHlqTVdSN1oxN0t1RV9JQU1qUGlKcDRaM0dkeEtQQ25kTXU5MF9nVzhlSWs3R3VXbUVTSHliZEpiQTNlbDRnbm1DMXJKdC03anFzMjh3QUpVWmdiMWliNUdZNklYcE4wcGVyeTZoWENBXzB4dw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX2ZXcGYwTTg2S0xtbVZEZXRUS0hHdW9CZkZwV19oeHIwT0xMekhDamFPbGFVdG9WSjExMklYU2ZZejJnbG5DbHZmSUVRWFpBZjAzZlpPZ2dSRlFIT1cyMTZ3RC1TMFdJS0dPS0hYakZYNEh1OThCbmJDWEFoWFJNRTB1UG91NUMwSFZDd0Zwb3BGWE1WMHVjeWN0QlExTnQ5UnlhMnFwaFZWalhrOUUzdUlTMTR2Nnc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSlhrMXJncUhXWklvU0xBTWdIcV8tMVJYajJMZ0dxY1k3VFhwNnViZ0xVY1Y5ckxqSG1PanV1VXFTMnBHU21PMGdOMjJYX0ttR2RQUDlscU0zQ3hUakxCTThTYW1lc1otaXZOdDVlVnhBWkVGSGp2cDdHdXhkeUJ3aXdiajZWN3c?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnl3XzB4WnNhWExOOXBWVk5XZzQtaHViWG1jVnlxSHVCOE5CdmFmLVNtQ1hpSW9IWmh2UEZVeW40MmJWbnBVZjAyMVRraVlXNmVwcUw5Zi12NmwxMDR2ZV93cVlYSlg0VFpiTnFOaVFlaXQ5SVFKQ3JOTExvVzltWFhZMl90NnlILWVxTTJUa2hXcFhmQ281RjNQNVBaYkY5XzI4Sng0YU5UZTgwZzIyYzNPaXpnbk0ySzdiSzBHUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOWhWelM2OXI4QV9wNzFKZEpqMmMtUVpGcW5DTVRqWi1sR2tweGMyTFBNZExkZFIwc2hkX1VDWmFwUC1lZXpEYzRGRHF4MlpyRXMzdVdtSVBodGxQXzNUY2U0LUVjZ2NSUEJ3RzFBZm5sNGpNM25keW1vU2hEOXBQQzF6NWVNZkZkRFdoNF83WmpkWnItUHJfanRhc1ZsQUd2MHVuTlBfQlJ6ZTBaY1I2R0NuTkswYU96eks1enVGbTI?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVA3WmgydHZEb0lzSlBwSnNWdF9Jd1JHS0lneWNuQVpyQ3JIdFRJX1ZPSEFzTWZCdmt4N2QtdFVQWUZqMXJhbzkyMzNIX0hPMXdkaWpJeUN1aThxYU05anlsVHBuakRKS2M1bndvajNZbFI0SkpsTENRMEdoRU00VHRxRGt5REhKOUdiM0c5ZktRSVI5YzFjUDlzNWpkZFlmQjg5U3ZYRnhSLUVYRHJtcGJmUnJMdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA0TGZZMDFwNXpwanlCbURRX2tKNG02bU5uSWdVZTctTThyYU9hMEVzZnNtV2d6V29NRzhaZUF5OXR1SWdvRFhr?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeHUxaHVLeTUzOHd5bVRTaWhmWUxIb3R2TUNPN2puV2hrVFp1akxVM0cyb2xnNmEyTldxNjkxOG5EY3JSNnZLdWRtQVBsQm1wM1haQ2hFNHJZa0dYQU8zOHh4d0QxSEZDbFRjTXd6VEU5cnZRdXBBZGdjTVoxYVZqX252blBQelJmS3lFWElLTV93UQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSE9nd085RUZlRDNVWS1IQnlWV3RTNFB0dHVMcnQ0andHWmF1UkllNjg5ckhSeWdLa3lWYzFkX3VWY0tEQzFBNVJZenhGMUhIUzBBTWNBRy1GazJ2bXA1U3I4Tk5rNXFDNUY0LXh4aE9ZcktHYWpibzgzRW1YMXhOWnFGTTc3MmlMSWhnOFRRaVE2OW9wcmVVeDdTOVFMMVpVV19oa1JDb0ctOVZxY1hwa3BmbEdSa3dTb1BXaEZYT1h0Zw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vS2RHRGk3dHVaLTFnZko2SmVFZ0g4RlhFcGJ3X1pmT3ZTeUlKSEItekl0U3RwTjFRY1VIUmVNTGdQcVZMSnBYNlRWYzdob1NHUktCQlBHQ0REclNkYkNJVnBCSW56TDhHR3h3amlEdVFXQkZWTThEdThR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV1VOODZLUlI4VVI2YW1qSVp3bVNTQnlpMjZJVkFWY0xKRm5fZEk1Q2dBTEtCVTFlQzFBMXdPWTRNNER2UmxoZTI1dVplZHNKWjJjWXYya0dVQUJQeEdvYWRNRmpYUENRR3NRZWtmZUpLSnQ3WW1NV3RkYUlLWHowYVY0MWctMHQ5ellYWXJ4VW9ORjhMMzB6WV9HdTczU2VNOGhzNEZNUkVkbWloVGtid3c4Sy1WZ0VobVJKZ1lOZzI0eDkzaG9SbkVRYm1jd050U0lyMGFwWldnSUxDRnhhS1hIMDBEck3SAewBQVVfeXFMUER3MHBrUW1qQjBGaDE3SkxteEl2YlQtQVhONHV5T2lzQy1MZzhSQXlkUjdZcFU0VGl1YUtkeW1iOFVZNUNHUThKaUVPbVF1VkVqaFFvdTZIVnB2SURhVTl2Y2MwdlFSZl9iaUdiMEREUjhEMGxMWXFCVVp5NHFWZmhkVTFNZzRRRlNuTjdmQ1RjTmNkQnd0MzFRNXRYTFo1N2FuekZhZElJWjczVWJNQVFDZTR2Q1ZwaEk2SzVPNzBCNC1lWTZZX0dZbTF3UDliUVFBaTZYUVpoS3QyNFFST3NnZ1pJRUFuYTFMLXM?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWWp2dk50QWpCdTVRRklhbmE0amJvSFFCVFQ3UTN4Y1J4RnV6c2dJcHlNVlF5ckh4V1JmR2JoU1BOUjBxTkJXdTlnRWRNcHlQSnRFVWJkOFJfWlBYZXgyallzOXZUQ3E4S1B5YmNENVFhQ3lVZTI0T2Rldk9CdFY2WUdDa2c5REJ1a05nWmdtbV8teFoyUEZuVUVpM25kSkVySms5eEcyYw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONU1vRjBCazFVMHdzOVlIekJYRHl6Yk00Um1UdmRZV0tWQ0JDelV5dWdwSGtmLUhmVE4xWnVIWXUxVFR2dXhSUVQyVEw3bVJ1NGhtSTEwZXdjMzBSVlZ1SEI4dE93VVltQUI1Qjgwb2FrWWtiUWF4VHVoUmdFV2poNkF4ME5xWnpCR0REWGJHcGZDUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcUxjcnNFeWxXRDdoQ1FHSDFLa2ZPaFVBR1k2ajBISW9WQlpsWi1ObW1wNEl0bVJaRC1LZWgzT2JVcmVWYkRrdHRQNnU4VEpwbWx4UEpyRUZtNFRGeDQ0emVENjlQdGRTdVpSSC1VcUJSSHY3OTMybnp4ZFpuMUdoMmlmSzhhYXptYi1sMl9CQ0QwSnFxTTJ4TQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY24tRnlQamxWaGxsdmNJYzl2a0doV3RXbmFnY20ya0U0MTd1N2J6eHhITUlTNHJPNzRVcDJoR0Y2UlowMFozaTlBY0JLdHY0TDlRbW9BOXA4MkVRODZJSE8wZmctSXdpZ2I2M0htaGJxRjdVNzQ0cHRmWmFqak9HdEZfVTZ6cEtjSEVNQUFfY2VlOUFkVFFyX3VwU1dLZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44THBMQzducjV1Z3UwUG5RZm9EaEpzYnQ3UUVFQmIxekxGZjZVSUR5eWZxSEx1U0t4M2gtSzFlaG10T2I5VTVwT0EwTmR1YkxlTlVVU3VNLVQ3TTR5cmtYUWUwY2t0VGN6TUI2VQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RRzF6Rk1ZMEtvdENycjZCOHZKODdWaktWWDZ2VV94NDRqQkhwZWtUWW5lckE4Zkh0SzZWUkM0eGFYYkVKb19rVC1ndy0zdmt4RW1STnRSbDRKcWVQWHZPaTN6T1RFdVV5MTN2TURYSXM5M3VlSkdYMg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1ZmRlVKZnRjUVRpbURsQ0tySEctSExYSFAwNTNQVVpJZ21tMzJVekc3UGZDX3NLZVhUb0xJcVVkamRFdVlmRWRXNDhoLWJQMHE3bUh2RHJBMVgzVEZCNjQ1MnVqdnVXU0xRS01YS0JWNi1EV0JBdWxBSVlKcE5Sd01uMk9yajNtLTh5ZGo5WTk5VlQyRHZhcEdodzNXcm1f?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOWpwMnU3N1hUVGFBd3VqUWFHNUxSSjQ0ZzJVMm9SYkgzZGZtMGRiRnlVeVVUSnA1czZPZ0sxTUdCbE9MX2ZlYmZwamhTVnhNQ1FQM0xFa3huVXNrNFVxOHhQZHZwUGVBbjZmY0Rrbk1tTGREUHpSaXVpUXVFOHJVT21tYnpIamxsM1NUVWpUbS12UXBtM3VnOWZfNGZac0Z1cGVoaWFrNXhMZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xMzRFWEx0cnZJcFhIVk8xRi1tc0ZtUzg0OE12cmRXV1VrdDFXc2hERXdiRnlzc0ZpZWVBTlNGeXVyNDRscmh2ZG05am5aOFRzTUg2RWhaNktVWDQwM2ZrMFprVjhHZDRVTTdV?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtb3hWaXNrd0daS0VpcnRaQUtwbnc1S01WcFdmZTB3OU5vUkYtczBuYmY3UGVNYUpnekRRTFBpOFQycGJtYXFNcTJQdVZRdVpPc3M3RzVpcXdfU2tTQ0xydVNBNXVyaDhtRDdqZFJvRnA2V1FCOVE?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR2JYTWUyMVhmc01FckQwd0lSS2loZVhvZ0RqaEZSSUdGdEhwVUZNQWVKYmRaZXJ4eEEybVVvZGlrLUV0bFdMTVlNRUJaSTg0WUpjM1pzY2ZWNmMyb2Y0ak5mUkZYN25kaWROOVF1SmZlNW5Mb3dHazZyeFo4WC1OZGJoRDltZU0zNXNFbWNoOV9KOXJNYnJTMnZ3Tk8waGM4X21qcg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.cnet.com/tech/mobile/apple-reportedly-considering-ai-agents-app-store/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/ai-giants-try-to-solve-problem-of-too-many-agent-standards-by-creating-yet-another-standards-group/5315144",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOenp5ZmJUdnkyaE9QbUo3NDAyWDlGZ0hmQ1VILVRBOGtjTWZFenNFYXcyV2N4V1J6Qjd1UFpxTXpnZG9NajdWRkJpR1d4ejR4VXB3?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05UHJDbGZFOXFQclpJXzVTNFZuaG16THFrTmVNeHZEU3lMZ2VsSVJFM3ZyZGI4b1o5TEJ4UW5sLVNUN2V2QzFjTm9lSUhJVEZnbmc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXdGNE82NTVJR0RfcWRaZ0tyTC00LTBabTZRaHQtNEdWdUU2UGxfMl9sTkRSQ1hMWGJmU2VHeUhEeHBDOVpCVU9qZHNsZF9LZEdHNnhKSTJBSEdQT0taTnBLQ2NDYzg4aFg5MlZiU2RNS19PcFdzLVRxM1FzQklOMWJnbnpnTXU4eldtV2hpV3Z2VlVobkIxY3JrdzRmQmJqM3NGR2p2T25ndklROE5FSHRnV0NDNkJ6VF8tR2JGVQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnNMQ3NZTENWeTlfNGtwUDVuNG5rT3lrY1VRcXREMGhtdGJ5RGhwUFRlck9BWEhvdk8tRUZMT01oMExMNE4yM29Yakl2MnBVVXgxejFsd0FrT0didGVneWh5STlYRnY1c1J6Tzl6OTR0LWdOaW5lYVlvZjJYZVNXdDBxd0IzNU5JVE1OZHdhdnBmVDlrV0VJ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://isc.sans.edu/diary/33582",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://apple.slashdot.org/story/26/12/07/1958220/apple-is-embracing-a-legacy-approach-to-software",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSVV6OW9qZk1sY1hWVEQ3cWRsTkxDNjZJSlBuSVpyVmNJTDVoQU12eWFXTjlOQklJeUF0QVkyTXBTWWVoSVpxSEFMTFdDODlWZnNIV3R1UXZoa1pIWTZPX25WZmJBbDFfYk91cWhWRndSclVydnVibW02WWlxcEtYdFdWSGxoZERnU1ZsNDFUcnFRSHl0bnFrWGowZ9IBoAFBVV95cUxOM1ZIMF9vWkgxckRDRUh3VkoydElOU1Z5azlvNVFxelBCWjRBMFB4RXl6R2l3S2twdzVNREE5N2M4bG0wZ0drTWxuVEpTa1NDdnJkWHdPb2dQeDlqemp4UnkwRmhMMTJQZVc0YzJSNkM0c1RTdFpTWVc2VWtMemktWmRlc2NNRXZhLVJlSmMzSmQzcXdUVFNxUFRydzBobjNL?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZjVrZ1JfX2lLUTVvdG5uSkh2SmJYRllIb0ZoblRPdkxhaGN0eDhWUFdzemF4TUFBSUR1NHQ1TDBWUzhpSk9xVlZnbmhxZTNzbXBPRGI0NlJrcHpxNnVWX0xSeVlYYWdMTXZrQ09FSkFydU03WjJKTUN2d0FqLUpRXzFOMlNmcG1kVjVVd1dxcGJrT1JvUTlPS3JHd3ZMOUd3NWdkeDZ4WjNDWndfYkcyajFn?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMEZ6MlRkaWFhZjQyekZ0bWNiZHBqN3M2NnExdHJ2TEQ4SUszSVJSalZRMkJkMDdUUUcya2dEclQ1ZVpCRWY2NTBoV0oxUEJHN2tiTFNsVzg1R2t1WnplanVfeEY4dmdVQ1dvNlhoR2lNZmlzNlU2U0F6aXJHVmFYWlUzRHZZSU1vM2FR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdUpaOElBOXZOd1lkRktUT0huQUpfQ1ZFcFVtNEU2RlRFeFp5Qkw1bndFeDJ3QTZILWNOaUpIWUZmbnpvSGxwOHA0YTNIMmRoWGk3ejlYdWI0d3Z2LXRIV0lFUTJJbGo2ZUlvWUJSRGRpd1NSXzJYb0g5eldnbmlGRGlwaEVCZmhqVi1waA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR3MyVnpNcUJVQ3Ayc2N0UW5NUVZuTWJZa2l4bWtscVF5UEFvcjZfc0ZLTGowa0Q4VExiRjhiODVoc0pScGNsTHE5eWc4VENnMFZ0UHlfTjlLVDFnODZQSWwzb0JJMV9YWXZ6azk2U0ZQM0ktOVhMSGtDeFZZekxYa0dxdjJrNGRlZFF3bjY3UnlvN083cnZhcEVCUHlZclRfWE0taENqY2sxbWEy?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjZpY2MyVERWLU9QQkxnZENCa2VOWVJaSkNnVTlSb2Y1bDZVRW5yQkJBeG4wUlRxRnpWYmZWb2NvM0J0aGVJX3BnSG4tbm5KaGlxa01wcHhLcm8ySmQ4MVBacDcyQUZWa296TTM1TUEydUIySXYwdHU1OHV6azVuLXY3cWJhNVpwQ2toNTRoTmVGTVZwWDZub0pBYWg1WkhkaUlNcnEtRUtEMFJYWWdjdGhZMDIyaVNGb0V2Uk90czZwMGNIdFhEZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sRl9OY0JXc3RQMTlTSjBYT1BBb2M2emRVb3VnbTBQTHVndDJZOW9ybWNwOTZJTXlraVlkYWQ4WDR1SWY5MXNPOVlzVkZTaDJVOWFxSWVyUEI3ZUJCVWpoRXpVa3VxTFJQMUVlVUdKSF90Ym1mX3dURXBR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUpBN2JXeU9QQVFpSEY1STFUZnFHOVJvWmFYdlZQNEhaRy05SWlVREtQMkpEcE5mQ3pqa2hPSlFpazlONjctQ1plWVlzTy1KOUN3alMxQnJfSWczcVI2aXgycmd6MmxoSUhnWlBMY052NGtBeHg2cGdWbW9xQmRwX3pQNGlSbGNIRkJUbllWZTBtMFBzQzFqdFJKMm02TFpYVDFVdElCNWU?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.saastr.com/im-done-investing-in-ai-that-just-steals-software-budget-show-me-deals-2x-bigger-than-the-pre-ai-incumbents/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeW0xMVc2ZGxuSmVnUEItUVNnY0NpSWpwNURDbE5zb1FqdlRERmFyWlExTTIxeXcyejlUVU0tWTJxaldaUFpTSDZrZkh0aHBHOEE0c3hQbDAxTTR4N2k5UVFRejM5WllaVGFrV0JtSjQxQlljcGJFWGVoZ1oyV3ZvekZHcVhpNmZ5X1JLLWtHUGwyVHh5a3E3bVBOYXFBLXhvX05qVVFGZW1MVWc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://9to5mac.com/2026/12/07/apple-has-discussed-creating-an-app-store-for-ai-agents-per-new-report/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNWjBVb1lvTS1FcmVfNll2clhYUFVOajJCbUZJcG1aUGJBcTRwUlBqNTZXMGNGY0RBOVVtd0ViN3cwSkZreXRDUHYyVUVKNHdXVDVkbUllYlo4X0N5OWpobFFBeFQxRW56dkZMWThrWlhQVmtwVl9KVU14dlZ3eHhvenZxT1pDdDB6RG5zYmhXMGZkekFHa1hBZWJMenB6TlB1dURyRFM0RmdCekpaUHltN3JUOHRBMThwZDhmLUlNR3lmTWNVZ0VKZVczdFVNMWl6SU55eEVGRkF2TEpkMVl5R0tRQzE2d1pUdGduRzFR0gHzAUFVX3lxTE9GV05EYXQ4Q1UyT3hFRm1Jdkxja1BjdDdIVTZqVmVCemx0Q3JzT0hteVcyeF9ESW53Sm5HMEtKVHc1Z1BudmJiUXV3UFBubGwtZUdHT3dOMVBRUW5CbmRXTmdRckJoOTZpel9Oby1FWURObUpKXy1ndG5zMmVRWFpLRUk2WTNneFVJUzM0a2VGWDQzMG9STG50Z1N1OWZxMXQ0cmZKSTJZRmF3aE9DeG85Ym1GZ2ljZ0JpMTZ6d2xHMGJjS19lcTNZZTg5Q2g4ZEs5emVhTFB4VVRnemxnOTloZk1DbTJvanJRRGM5dkZoaldYZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRzFUbXYwbWhva2ZPcWVYUlEyZDk5bVg0azFMdElaSUJLdUFtd0tkVXhGdGt2RkVyM0hqSFZ1MmR5OHVHMndZM29qc05JYl9ja0VMdWNuNm1ua2JpQkJ4WmkzUDZOWUV5RDdlOHRkNkxsR0l2TkpKdDF1VDR0LWhfQ09qR3NUS1RObnU2WVRmSEdJazVVN0ZKMzBTR24wYXpnZHpFLVUyZUlWa245RmY2OGtHOFNXNVNJWGxubDZQVWlfck8xTGJfR1dNUV9RTDlPYTQteDhyUlZxOE5zZ1BEWE4tVQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU3ZwT0puWVBmVF80TEhKSUt6LWJ3VXptMmR6WjY2alBwREVsMzBNTThwcVRrc0MyVlA0d0ZIalB2OFNqVFlYWVNDWTc2TFhYQU5heHZaN1BWNWxPU19jZE9nS0pGc0c2MTlIbU43ZE02SjdYMXVwSndtTW9Mb19LdEs1dmdoR1RfZktVaVdLNTlSUW1hZDJYWA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaDRCTDdBNVY5X2MybzB4bEVUcUNDVXUyMTJDeEM4T1pVN2hidWI2bE5uMk5HcjE3Qzc5czRRdWlONEo3RWxZY1RacXFjNG9fTnlrazNJUG1DQ2U0NU9PeDA3UFRORHdSeTRZSUNNcmI2bDE1aEp0MU9tckFmb1V0V0ViVG83OVdOYWp3dG15Y0hJRXJLc3lwNmd6bFp0MjlMdDN6TEZnZDJ1NkswLS1mRVVaSXlvWUFPa2NNN2FqLWJyVDhHWENZVlBJRdIB2AFBVV95cUxOUldzdk1mLTJpY1NKWFE1dUd0eUFtTzBodm5tUjFhU0JveG5ZVjZCcDNNVWlJNGFDZ1Y3S252am8tUU1aUHpaWDJKVzU1T0haeWw2S1JKSjkyNWdVT1ppb1ItYlpxWXFpTEdmU3hISmpTZmlTR28wVVdaOExUbHktbklOYlZWQWtib1IyU3NvZmhFN2ZmR083akZsUFRhbzdTYlZtSVRsd1pYN3Z1a1c0RllzazV2UEl0OC1Cakx0VTZQS1FTQjB1S3BuMDg4RWphbExmS1AzVUk?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.oreilly.com/radar/your-ai-agent-inherits-every-shortcut-in-your-data-platform/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTzBvN1k4aS1xa01SeGZKU0hOZm53a0wyX2N0YV80VXFZVGU3azhiRHN0UUhtaGlabEtkZ2ROSVRyaGgwNGozU19wV2RibHduaEdoTlRzUXdGem0ycEhyMnRGdkhpa25CdDFMcGgwZjFzUGUzQVdSZ2ZHNFc0YzRNMHB1SWdXSVdIaTNHeVVtSGR1QzZhQ3lVaXhfM3NzV3B3UUZCV0UyUmFVODFkeV9fTWpaSHlYaUQ2?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.infoq.com/podcasts/preventing-credential-leaks-agentic-runtimes/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeC1MWVhjQXNxT0JBZEI0UHhpXzliLVNPbGVER2I3S1BIZVV0bzJFZW9nT08yNGRYSmlXN1lHYWNmWnZ3cDd6TlpwNTN3eXVNZTFXLWR1NGF0alhCRjJFOUJqb3YxS0YyWm9HS29BOXZmQlNiZFd1MlhQcUdfZXlONVI4amhoZlQ5RHdySVNIY2ViSnc0LUx0RzZ5bXB6M2ptZ0xpUUlDTDYya2R5?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGo5ZEJ3NDg1OVBwNlkzZk5LbnFKckJhaDhfZDUyYlJxRl9NOEo2SE1oa0lwbGFBV0RYVWp1TkF0bGZEcExuN3c3WGlZZU05R2lFZDdyQnhHS3FxdGZ0OTFJZlJDY256LWJNaWZZWkpqdmprT2dZREJydVBOQVFobVloRWRpUTZUVHRKZ2JaWGJFQzg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYl9RcnZBMzBoWUcxTkdoVnpLVzY3T19SemFnbVZvRXRRbF9sWGVuVnJtaWxIWWM3aUlFRDZaVUlGc3FnZnFkOGxyeGJrZkx4c0VyQ0lXampKRUZ3elhma3JScEFyM3RNR2I3UXRKNENQdGMyalF2SlB6cEtNbHpfdFlDZldnRDlIaUZmU3oyS0Y?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1teldNZkRKRHpLa2ZsNXRycmQ4UGdqMUZHbXFmd0d5NkttbDNfLWNSdkd0cTVtQmRaUVpidHFyNkY3Rm9lMDkwVXdKT0lvVTljN3d3Nk9NTQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXZoaC01YXZ3MlFJU3Y1T1JVR1pBQ1dSM1JxbVdFb0x0VEttNG5MU203VWRwLVlSUHNGSURRTjVGX3hZcDNfS1ZUY2M1T25CbzJ2TnlmckhsZWREeTNQVmtYX01ySjI2UEFnbm1OeGFoMWtsZWNqMmRxY2llTFE3T096eWNsS0RjM0xoajN6aXMyeWdLNnhfa0xiQjgzWTdJXzF6T1pHV0prSnQyTDg4?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.businessinsider.com/junior-hire-entry-level-jobs-ai-fears-obsolescence-2026-12",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdW5BN2xzMDBpaHhSREpIRl8yMjc0eVh5UWVKMDJUQmIxRjcyVGdHWUNlcENCSDRtMWhqdjZEQW5oVC1QT1dOWTBfWmtMNFEyX0hEaTNyRUlTU3owYnA5OW9iaUg0ZGMydmtpWF83SVZkNXQ5ZW4zM1l6T1VjckdVZURn?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1bUhwV0VCTlF0SkJvVjN4ZXM3UjNUTW1vaXhRT1piM2NjVzZXbnZLUnJxandXQ2dQbzgtTkZxNGdmWDNxT2lfUlYwd0FSSzlubVQ2VnA0UGRpWlpsbktnZWNSZGNBTHJDc0ltTkRBMVgzQ1JyV1VB?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXdMb0VvNjRmRngtZGhaaTUtTFNDd3ppZVNmWllTM0dCRjhxYkw5dDBaM2VPc0tJakJ5eUU1Z2xtTG9maDVScVI5bGliRzkzalFsSjExX2pxX2U3OVpDeGM5YjlPUUxWVW9LbjRBZXlUNC1kRHVsQlV5ZkNuWEh2ZDEtcHg3dTkxY2hrSk1LQksxS2tWRUJrTVpqRVFkQQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSUlDZzh6aUZVNklDdWhRNFQ5R0RQbkFOVXZXWUhScHpaWjkyc0dwc3hqeF9YdVRuUkNPWGxUU2RmbXFxTW82RmlaYkRWOEJKQjZSaEtRcXFhVVFNX3RnYk1wMXNzMUJ3S1VZSEx2al9LU0htYW1yMkZmQURDOF9DYkNxWHBiMng2VUpmVzhyS1BaWDA0MHg5eExpbEFZSjNpVmJTbi1NNWtoUkQ1VnI0V1hKUGV4Zlk?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTVB2dGRrZ25LeE9iQ1JlbG16ZUFYM3VTN0pHclRJNWJtcDBuXzZxakJLV1MwWkJlVXhXaTRVWFpkdVJ1VU9tZUNfNW1VUUhsUXVCQzJCZzBNekxXUnlOR295ZU9sVXJBYnJwMURPdHFTUHQ3YjhPNnI4eFhDMGNCd2tLendPZnRWRGRzLUlRdllZanluLUtRV2N6c1NpLUNmLXA3T20tU1ZQTlZabG5XbVlqaDFSdXVDcGozMk9hYVIwdDVl?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkFJeWR5MFdiUWRlaW9yRTZCbkUwam4xMDJQemM5OVNwamJpQzFUbUFPbnlUa2t6M3VpUjV4V1dfbFlPQ0RNWFpDRVRSMHgyMmtpRnRmYk45NE43TXppbl94UlNGUll4ckRMeFRHdUw2aFpNN2dmNjVWeTNMVndqc19KSXcybzg1MUp3TnhJM2lCTVAzTnc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSGRRb2ZvZHpBenc1MmZYQkt1VFhtbkdWU0tlUHlkQjE5VEtXdHVSaWkxdkMwbUdWMm9CUHFfTV9vdGFmRmZ4dktCMlF6MmJvTGM3RldvaEdKb2o4ZDFmd0lnc2xHbUhUMFd6Smk3T3RZcVo5amd0b3d1M3B0YnVjcVF5Qk9teFlGVk5Xc1NMSzZhaTJTc0VzcWdlc3lsam95a1NHZFlJOEtWQWtCT0lib1pB?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPTktpalBlV3BuSC04OVNFVjB0RjZvQ3pEeW80RVluOTlKcHVTazF0RWx2R3JqZF9PYXMtbzhzVEh2M1kwYTZvUGJqMWxZTy1JTlg4M0JodHMySnVZWkZscDVtTDVYalllVVdER1gzNFNBMk1ZTkRRLWdaRHhFcGRkUG9RbC03dkdNNTZRT0dFRGhJZGRfdVZGdGhwVE43ekE3a2VaNWhZVmNnSG1Qa1o2Y001enNkeXBaNlRXYWtLUXBBamdYV1RnaVB0Ty1ERjctUU8ya1kyQ2hOMjRrS2FYd05HYmJWdUZsS2M4OFdUeFN5LWFPOFlEZ3BFTVRmY2otdDBIMjVuU0puVTY1V0ZhMTJtYnRPT00?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRGJhUHR6Nmh6MFg2VXRrdjZkaENFM1JyV3lTWnloTWlTZHZNMi1fdHlZWU1IOUE4bEZOY1dYMFp4bllFT3J3NFVPTklVUXhtdUpPejF1NEg2ai1SbDlQazR2cF8xTnI2eXZSdm5CUnItX1E0QTFGb3R3aXlWcFg2Vy0zdGlObEQtZC1Ya21ja3BYX2x2cFRZN3VuQlVPbjdGdVF3a1VYNEtueG8zQXg5R250NjRjNEFkOXVCRm1NU3VUZGNPQlVzTWpyTU1oRmZRT2pyOFpPdlkyTl9nSThvQy13MGVqbk11Nld3LTA1dGRWSEtaNGtNMi1BNGIxaFNVUVpuNmlqNA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNndFbnhtaXF0QlNiSEhTUEdNTHc5V3JvUjl6VXN5Y3JvYzBsdkVLYlAtOU5KRWtRcFVYT2dJaTRXVGJlckZYc1ZodmJ5cXVmd1JCY1BLcU1Ga0R0TTRvbUFHZUF1cVpDVGdnNElER0Y4aTVWQXVtOE5SXy05M1ZQZEJUSVBfTER2aVUtekcwWEMycEpORVg0dWxYRV9xRHdpMnZCcE92VW1ONzdSYjJ3Xw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYlZmLXAxS2hsSGRtbE1HMGN1NnUxbENCQ2Y4Q3pvSUlPb2I3Um5qcndmM2Z4eU9COVJOT0lWQ096LVZDMjg4bldJTlctUXNUamxtU1g1R1FrdlFZN3JqZW9Ibi1lZUFBaG1aNldvLWthNmhieFhVckVmOEtPdWlLdUw5T05TZzc2TnhRSE9rYngzdjA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclpIbGNvM2R2YllDUFlzemxad1RxT2psRHpTM0JnaExQZGZzVW1KLWV0RGFaRlJ2Tk5RRDVTNXVLeWlReVQ0TFdWM1lYd04ya2xKcmZJcWx6WnllaklRdzJSUEZHa1NEQVVzWjdhN3pub09LQmRUTjFjVlljb2tvUlN5OHYxTTdWX2xvTWVoLTZ3LUdMalk0cXFwMlQ4SnczRmZOWE1nMVVvVDZueWNYMFZ3SHFGZG9NNWxoYkVSNUExRUVhQ1JjRW13elNKQ3pFNDBIbU5n?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPazc5bHk2Nlo2Ui1Va24yNkp0RWRoRkZneExsZ2tRM0FnaDFBYTRoX09LSmwwVFhfUzhiZjFoRmo1ekVsQklwbUdGMHFGQzJhYU01c2NVUFhtMEFtbDF1QmR2bEgtblJraXhVdTAtUGZMdkhfcGNwN2Iyc3NRaHAxNko5ZS1xRjBRLUR3eA?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUWJ1bHJFUDB1SXRaUU1JbUV1YWRXOHZadzM3anFucXEtSWdYc3UyY3pWcVlYS0JVSWdKWlNVUjJTV0tZQVJENHdiTzdnQlhPb3REMTlyeldZZVY3d29RNVRQVm82d01CcUFfVmcxQ3JhZnFUTmRSRk04YzRnMmhKVEFzX2JzQQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9la3EtWUVaQkxwaDBKbk4yc01yQXZWcExRN2V0dnJGc09jRmFjQUF0NWk3TlpSUF9jLW5WS0NmN2FoU2tHM2hQZjZraTVTd3FIb1JDaWhXeHhSaTNJeXowaTIyZXRWZUQxNXo0aUkySDVaa200SFVfd0RRdWw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNRDZVMEJpZ1RNOC1XY3hxV2Z4cFBiWjYteXo0Q0djVzVtNFFTVEpkS2xlUzhzZEN6dnZQY0xEUVVmOWlJOVQ5RGlnb0ZzM0o4Y01LVlNNYXE?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkZGdG9ESkc0UUZyN09BTnpzcmpISDN0OXByNE9RSEF6dTAxc0FqRjlHWVVyOHd0WFNEcUhDRFhheGYwMXFZQk45Y0xET29pbGdCMk5VRmlGLW9GUnl5TTgwQk9HRzN2UFkxQThXYmZDTzJjZ25wMmxNYi1NdXlXbTVaRklBNVJEMFdKU3RPdS1lLXdacWhxSQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1RNeXRkUF9xZmpuUm1mOVRubzU4WnFGVVFfb3oxYVhHNkxuc0Nob1BVLU5yN0k5T2pHcG5jelJ1Q1JaRVNDU25ENlRBVFRWekJOUTN1d0MtQjhnT3M0bE9OaWpOR2Qtcm15ODFDeGpXOFpZS0dxc3ctY3ZvNUJXX3hPUlN3Ukw5MEVrVmIzVEhDNk1tUUUwNzlwOExGdUEyMFNMSGNCZzROcVNYakt5UnZKb1dUclZuaFRv?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSmZITmNpWERaSUVWbU45Z0FoNnFyUHh4dlU2aXNZNGE5SWhLcTFmaVFPQk5WY2M2ei1pYzhZWXZaOW5aRVI4TnBrOGhneXhqQUFNTXl3aEMwbnFiN2lYQ0tPMGNqc1hzbVZGYnN4NHUtRWF2ekhSMDZqd2stREFOUFliOS1YQjZY?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0NBZlRYeGZrNDdCVS1jTEdxQ21mMjc4SGtLbWdHZUljUzc0eGZDN2ZvMWJTWU9uUlFLX281NVRuUG1PUFd6TnZ6WlRac25uZkZaRG5paWZfZnIyTlNYODdpQ29ucVRRbkxmV19Yc05pOEswTk1BOTBYN0NwNWNxLUlud0wydTR5WUVJWnFUTzFSbmpoYlItRWVIQTQxQWx3Q0JMR1dkWFB1Yy1z?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRlBycFI1cDRYSGExWE5zZTRhU2U3aXhZeGVmUVVOeXgyWFhXRkVoS1RQOWtGbnpxN0JsRWstbHBncm12bjJDS2YxTHdXRWcycFRDUlR3RVlWVnp0bXBCVlExRGlsenhtUVpmck5janRKcDkxcEFFTGlEN3h3bDQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGNsQzN3VlpkeFVBS3B5bHhiQTl4Z2s5MkozQ1FfRXBrN0Z5TWpqei1GQXhZNVBQUEZQd2Y4ZWVNbzBqVDdjX3Vxb2xsUEszT210VW9hUGwzMHRIWUMwNV9pVFlTUlVqV1ZBMENnSjVsTHNxTXZmQTU1YU5fX21DRnd4dTBzUEVTR2U5NmpXRWtGcDNtT3dvZFktbWpQcWVnRlpuOWZqcTRpUzIyeGRGY1I0QjJlRWVxM0pucWJFTEhiQUR3UHc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BY0ZDQ2VVLXRZZThLNG1MVWx1RHkzc3NDYlVjRHA5bG9jQkxCZHM3MktFUjF3TkdJRWZBNGdGSjhwVnl0c3RNd2E5SlVTMkRWUzlFY0JIdWxESHR5QXN6R20zeFRITHJBSGN3Z0l4Z2NCbVhzaHc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mUUs0a05DZ0o4UnpoZjU2TW1BQjNZZFNvelltdFRsNTc5RVFwcDNtVXFqcXdmSDBXVkR1a2NGQnZFU2lLN2tyM3Zma0ZSb0Rib0kyUkF6dDdIem9xREk4a3NOVTl3ZmJDUEU2ci01bmJrRWFwcGc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYk1RaUtsS21KakJIMjB1MkxXNGo5WWhtRzlUTEdUTW5Yd2VzTE1sQzNSeDBwQlUyZVZ1N1pWMTRWRC04cktlOU5OVFZEenVGX0dEalZzU1dZRVUtQXN3b1gxWWZHWmtuc2xRUUlsVlZmRVNjNFRDTW5mRXl6YlVlMkJWd0lMQkJYNElZQ216WFFxMU1HWDNVUGE5cUluak03MzUwWUEzVEQyNV93cUJ5b2UwT3ByQQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0OTJia1J3cGVEdzlzdEhIT2FfQ0JMRjZLd0hCTkNYZ3BhZHZFRm03RmEwX3hGbV93SlQwOFNjZzFmT0pDQnNpOHR2LUR4bVhYYlduMlEtRlFVS3VEdlJvVlhWSThLZnUySVFwdDFMaDZUenc3bThWOEQ5dGpaMGM?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObTRYQWRUaTVwTHJXQ0JPWDIwbnZFdEtJZ2dzZDVyMUlWZEl5eVdSdE9KOVFqUkh2ZWM0UVVfQUQ2N3k1bTZLY0ZlZGhsZ2FmUFp2XzBUUzM3VG55bTl2ZnlPd2NFdWhJcmxjMVZKcTJtMHZITDBTeV9HN3o1bnJpVExqRG02ZllUOWZtWU5ockl3M3BCb2lDMEhpaTVVdFJEdmJEc3l3?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWcGdIazhsT21fMGRBSW5Oc3BkUnlmVjd1ai14RjdyRjhrWDlKeFFYTzlTcDk3aG93UXhyTUhidWNaUGFzS3hOTVNYMS0wQ0t1VFZhWkZUUFlfTEg1TExNUWpkdkNpTnM4cU5JRnJMeWtLdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSEdoSW9ESEdmOXA0XzYzQjFyRVdCZU5WaTJTV2ZDY0pkYUpfZTFOX1pvSzZVeXIxNWNVWXpCdVFva1V5bHpxNmxVV2Y3blp3VjhMa0pvQnRhcTIwOXVDMURQTGFKbWE0SmJOR0xmbVdrQnBJTDlJYXBaNDJvSGNIQ3RIa1UwZlFuVVJHUzhrZEFlaEk4NjVYN0w2MFRCZGdIa1VaeTFQeVVLd1B1akRKc1laZzNyVndvUV9qVg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2tkZHlNQUV3QXFXVVNOTWUyVjdjUVl4VXZXNlRnMkl1XzRqWURuUm9FR3B6Mlk4WnZiaEI4VDZOT1hCQmdta1g5Y1dPMzlyLWxDaDBpMTVUVUhzbzQybFN3eXhmaFdsc1hwTmpMdUx6YkMxV0tGWHRqbUlyV1pac2s1QWZoSTZlaWpzaTdFaWR4SHo1ak56ajlKbjZyMlEwN3M2RWozTzFvUVdwMG1ad3dvOHlKYjBOa184Y0s0UE9tQmEy?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbm5Gdl9LZEgtNzVXOEpicURxd2sxa1kwMHZ0SjNGQk5uVGJZZG9Ed1o0SnF1ZklsOG45TW4yS1hJdXlVV2pUVmlsNVZha0dMSGxldElYaEdLaUhvanhUNnFFOTZSN2twdWYwN1AybmZUc0V5VS1hclI3cTFNb2lBbF9wUFhBOG5ndENNNk8zalczY2czQmNFX01IR3hqUE5nS2hWSUVxbGJTdWVYZHhQY2IzV0VHR1JsQlluYWFoOXJZVVFzRXpZT2tVOFJzSW95aHZKM0tYUnjSAd4BQVVfeXFMTzhjc3ZXWjFtNlExNmx3VHVqX0dmZWtnNFdFRmxpSnl2Mkt5d1lnblpOU3FORWdtaVlGaFhZS1h5OW9US3gwQXdxWF9ISDdUdUhrY3VsV3NEQktDZGZEUTVuaW5tVXBQQ3NvcFh1VFdjS0ZRekNWSS01cjhSamh0OXBqYWZKdjZvMk03bkNJWlZmZUhoQU1Bd1FNeXB0RVlsX2xqOWhQaFJKUUNqaEZFd2hHWFExb3hEa1RlMlhRTk5yY08wbVJDRWh4UXBFSXJfMHN2U2NoTFBYZlZDbTJB?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2ZBRHY5OHk2VUtCOFNlamJLdGtONmpQa0xkT3hxb2NuamtFWDZOUVhfckZvc21mWEtGWHZkaVBzdmxQdEVJTmphb1p6Sl9ZcEppXzFxTl9ORm5BVTBXSnZ2akxhUmt0SUtKaVhEWkJuZ09ZME9yancxbkVJVVlZd2pVcmQwUTBxOHdZSG1fZklLZk9tMmM3QnFQRTBvVTYyanZ1aDRYNFl2TUhaYU15Sm82Q0xOaEhyNmc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdzRjdy10SFFDZ3lvdmhHb0UtbEo1RjFtOUpDYXU1bG9McHVVRWI4Wl9KbHUxRGNnTU5EdWdmTFYxZ3JZWG1IREExNHd2Q2ZpYi1rQWxqRG5kYzdTNDVlQk0tdjEydktaQkVqSl9rQVRXdUctMHNHRC1SdkpfZjR1Q0tmZ1I1UQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmR5a2pnQkdxOERkaXVmai1vWG9FNUJqMzNDNmlvNC1uT0lQcWpaZG5LeFcyNVNabFJuZ1lXWXhja01haUVNQVRrSTQ5QWJtUE1KQ3p0ZDRsSzBEaEdNbUNRcjlPZks0a2pjTDVHMUFmanBPQUFyNzMtT3dQUjRsUHlCbE9KUFVEZmFTWGg1Nko2Y21WUmduWGQzRlpwajJMYUdQS242a3M0bVdPZXNiMDl1LUN1UHJqZjVzLTFoQ0ZqQXM?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1nRkdYWjBZMm1NdHR1T3lKaTFTYUw5NDVkY0paMm5TNXNwQXltaVYtNWJ1X01YSE1aczRR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1p2RHFSYmJXWXNhVlM0RjlWZm9yU3g5T1JtZlgtQVFUdFhtVHNZSHFKenlNdXFLNmFmbVJOSFVNSXUweHd6SFpoejg3amppa1BjeU90LS0zdFpSWTdYWHZ2N3pWNE1OTFFQODNKNV9YZjk1SGFQdE1SVEpQVlMyZElTbkI3UWN1TDA1RG9WSTJhZkx1R2Y1SlIwd3pDREVwR2c?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNelJ5M3E1Nmhpa3h1b3VoSjBVZU9OLVpXVWJ0U1o0bHdtX0lUdjctMXp0QW9pZG1oZnl6NDF4elpja1FlZHpyX3Rkck9rR1BHajRVWHNJNTFxR0Fxc1BtTEZ6SHRaUDNnUFFzd3JxaXhXclo5OWc5NWtHYXl5UmZjd1pQS2tRMWx1VXd6UE9rd0lvVlhwaTNPMGU0V0NHYVhtSEw5cWN3d2I5MFlKa2stU1NzMndHUDRDbzMyRHFCZjFQWGd1SDhqeGRsNXVlTTZHR2J4THVheUNrQzNUYnNGNWE2WXEtM0YwV2xTTGdLYWRyZ9IB9wFBVV95cUxNTEl3UTB3T3J2aE5TR1pUUXg4NzdPdzlXV2w2T21aR2RjN01WZFVGUmF2R21wOEtXRGxVUnRhN0N1YnR4b2s5MjRVRGVKRVRyaUlPM0FmRHFsM1JkZnBncFVFNDhDX2Q5Xzk0Rm14dEMzYW1aaC1rcWdnelp2eWZHRFB5QTJVbTZDYWFfaXpWbzdFb19OMm9oRXBEZUxzRUFxWUJ3b1ZNVzZ6eHVPUmxVMFVXYU0zWFpnbVluMFlwRWhScUo2OWoxa1BZQVZDWnQyTnlldjFLUVNvVGVmcE9nOElLSjZxbmlodVR6cm5MbGpValU2b1lr?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnNrbTVFMDN4TzZQbDZ2RlpuX2hZT0JOQkZCejNoWGI5ZEREaDh5c3drR2U3bVJQUFc3QWRVOUtoREJaM29TQWJfOFk4TGcyTk5aaEROOXR2Wk9pNVRneXVSbF90WHBlRndnUmtLejBqUnp2MW9jVF9tRVp0YkNsZUEyUmN4NEFaODZfOUhPaHl4STVJLUE1UkRkOXJwbkVYc1VmZ2JqZDcwUjBxNnpjT3Y3ZlRRNjg?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vTmdlZVZMeUF3dXZOVl8zbTlEckFVWFlRLUtrTHNpYUtjZmdWeGU3SjNVUV9iUEJUUUdLcWlyR19od0c1UmZTdGNEdXhwaGYyMlpJ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fQi1uRTJUMDZMZjhUdnUweUtOU0JWaDlHbW9XbDdWM0x1QUVfVTQwMWlkR2plMW9uZ2p5bllaTGxReUZnbWxFX1VyRjVBcGZXTzFaaU1aV3U4UkRvLTVzTVBCbTZBVFJNa2tOME83bjB2YkRObUE?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUZWZzhMSE52M1R4VWVOYlR0MHc4TFJsbVloS19MVTZicDlQNTlhbjNmQkpDS3J6enVwUGJKRFBOS3kyeGQ1QW8yR2xNTEswZHZCRGtjWHdEbzUxaVJVNjg0RXd4MkNmOG85SVZtYXNPNU9JZTBmdDRvR3BoSDNMUTFRalNvMW5lM2pzTDR3ZlpMX0hLYmE4OEtNUnM1UnVkc3d1UTdNTE5QUkdSUmxLcTZwTEJsc2pUV0JrT2Yxd0pWV2JudzZIX1JXdGhKS2xuTGtYNmYwZV9RbDdvdzY4?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQWlhVnZrSzFueGx4dVhpYl9rU0Z1M1RLWXZjYWpnREFtSXF2YTdyZzJXeW9acE5TMjFRWFJBcFFoSVVQM1JWUVBWRExkSDk0dElEZUF6NWJyUDEtcHpWbTFLUGRmUWtkZTJhUS01OEtEOTMzZWotM0FfZzlzbXNPejM3SXhsaU82OUhNMkJHQjZwdHJTTTFoV29aaU9pSTlWR2MyTzRRRnBhQzdQLVBnUw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85bUs1OUtpMDdibHoxb0ZHMkJOOWNWRUh5OWt3RWpJMUxBOWppcTdmOW1QaXFtMVhYdkdMc29NY1I0NDFnR3Z3SmUzalF6NTBEZTA1Z2hmd1ZzOUJ3UmZVdFZKYWtiV09hTGhEM1l4RmVlNms?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTjJxa2VMOGRLX1ZrWlhSOUQ4cGRJa2pwRU5oS0MtQnEwM2laRGNYQVJDQThmMjM0N0tQbi1oSW1DX2NXRHNVUUJycUVtV2Z0MlBZN3hOWmtyQjRUdy1qNGQ2UEt6Qzg5dGdSZUlPTElIVEJiLTdxY2pDUzlHQkhSQkdfWHJHVmZSQjNZQkNZcVdUT1NwZHFVOTFlNUJPVklCUXBaQ0laR1lMNXF6dURfQllVNy03aVl2QUxfTXg2bENvM1JKUTdZalNMSkRfbzFiRkZCaVhCSkVZNThnbkJvTFoxRTZDOGFXVE1ManQ5bWdtQ0XSAfgBQVVfeXFMUFlsRjZzMEpBRHRPWDg3NGR2dWFSSlc1ckw4SDkzanAydG5pd0tkVEFkaEpBQm5aTWZNSXlicVgyT0VBTkc4VTJvZm5oT1NMVFBWcU9BQUt0a1ZNdG56TllZYTRKRFB5X2hwZkNxUkN2WllOS181cFE5Y2dFbFlVQjctWDlIR2t1VUtYNXJCajJoRDUzTWJGdjkxZ0lxa0RKWmZRVzlSUkdnMk1pb0h2V2wtXzk4T0I0Vnh1TEMwNjVZbk53UFVLSHVjY2E5ajI4eDQ2TlRVb0UxcENQNlE2WUFUUzRvcnZvcUVPdDk4dDBrRVc3cTdHTjM?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0tlRnhuU1lNZm1iX3M3Vy1lT3ROd2EwVll5d2g5SllvSEU3OGpVYzQtTHNCWV9nR0NSQjdaYU9fSmJBdVpRY3IyalZuTDlkMkdSNjZxb0trV19yQm9rSHhZclhIc1dzUTBqMGJRbkYzNTJPU1lDbDRZalFNMjRjM09YbFpqTDhtOFVKLTFOcGVUVlBMaWJDbG9QZXJYTmtCY1kzTmJR?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSU4wY0VmTUNiT2w1aXBnbGJwVTNWaFp5TDNQYmsyQ3JwMGZhRUk0S2JRUkVNRHdiRld6NE9pcmRPMnNQbVpIbVpqX25EcVRtX1AwNWQtZWJfU0JzZjhRdkhZU1pyM0kwZDE1OFpZLUFhcUdZQ1NSQ2w0SWQ3UjRmcllhLVhJQmhnMnVnN1MxVUpqejBYQy11eENkQTByaWVUcmRqZTlLb3NtTGc1al90TWpkaDlWcVA1dV9aVmstVmpqY0N2Qjg5VjVIOXdRNFdIbERyLQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.mongodb.com/company/blog/technical/4-reliability-patterns-production-ai-applications",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMzVNQlBGWjZTOHhxdHlZdnJxTjRaeWVjOGg4cWxyS3oxbGNiRlNpQmV4Z1lROWw0NmlIbUUxV1BOM3V1ZFNiZjRUVXFVRVVFazJKeTZSVFV0cXdBT3hiMzVObWdkTTF0UkFvNFF6anFqREpSUm1XV0FiSDZUSFFORWduT2wyNnJybW5BYUNLTmU3QTJL?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.journaldunet.com/en/1559907-how-to-get-the-most-out-of-claude-design-for-business-projects/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/capylab/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://homm3arena.com/report",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOUhPRkJOS0g4eWo4UjN0cnloUGxibUFTNTlVajJ1RWxmYlgzdGxEZVd3OFYyVEY4alhwRTRQN29yc1pHeFFLUEpfSlllNnFXZV9qSGtDT1pkSk9lajI3azdLcUJ5V3BWUkF3dG5PSm93QVl5cW9LMGdXWW9EbjlBMHBtZnVDZlIyUlRRLWxhcWJScFFLR1huYkJ0YkVGNFZ2U29JQlRJVQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTnVOTzNveWNFRi05NHJCbUF4Z1piYnVSeF83YjBwZGNsOFIzN2FDUk9PWVJCaWZESTZyejM3REpKZkItbTFxdlRWNThvZmR0VC1GcnNYXzYybjBja082U3VhZEMzTFhqMWNwNzJNbk9YeUVTdGV3YVQ2MGpjUVBpSXpkaklMN0xtaW1IN3AtTUVjMGJsRkdyU2lLUUlKcWh1RHc?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNkUtZ2hsSDdJLWNXYmM1VGtBa05xbGF2aFZfOXJJSHVlNU1ZSXBIX0R3YlI2ODZxTHJ1d3VCekpKQ216UEJMeEYtQ2NzaVhQdUdjWlRhOEZPZ2hoYkllWFVfQjNWQkFTdmdha3dyWFNnbGxCYXZwMHRNb1BVSXVsdFdJejZ1M0k5NGlMYnFKaDFkOHpPOUExcGxGTkJ6WjRyV3hMQ0dTUG95bWMtSzAxSjFFVVI5a3JlR3RubHYyejZYb2dJUGdHcXVkYnQyUQ?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/toolglot/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/forkpoint/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/almnc/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://pypi.org/project/3d-agent-mcp-for-blender/",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzYtVUxFRThLdDZRbFJPLU13dDZ1Y2NONF9GbmNLTDJNU0t3YnlWb2xKb2puVW9zUy0xYUp2a3ZJZ0RmZDlKSk1DZEhLVWE4QVpzcVZrbVU4T3lKczZ4TWZRNng3M1I4Ull3TnY5eXVTSldIU3RUeXA5aFdYMWdTT1hNSHVtdw?oc=5",
+      "seenAt": "2026-12-08"
+    },
+    {
+      "url": "https://www.nature.com/articles/d41586-026-03814-5",
+      "seenAt": "2026-12-08"
+    }
+  ]
+}
