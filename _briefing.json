@@ -1,70 +1,64 @@
 {
   "deepDive": {
-    "title": "JPMorgan Deploys AI Agents to Command Capital Allocation",
-    "html": "<h3>Overview</h3><p><strong>JPMorgan</strong> has crossed a critical threshold: the world's largest bank isn't just using AI to flag investment ideas — it's now deploying agentic AI to <strong>directly control capital allocation</strong>. This is the moment the industry has been nervously anticipating. <a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmF3WVpSQVBzcnFCNm51WDE1Wi02RVpYcmZPTHVta2hLT2c3Y24xQm43ajh4TWlmUUc2WWhPUVVIdUc2Yk9oTmxKS09ZMmJXbDBmR0F0R0RCLVEyYm1mVHNrbG8xRWlzR3Zzb1FYMVhXbGh2UThPT3VWUlJVTTRtQzRpVHA0clJpMktFcVhaRGdJalV3Y19wZjRib3J4U01QN1g1b0hZelVJQQ?oc=5\">Read the full story →</a></p><h3>The Details</h3><ul><li>JPMorgan has built autonomous AI investing agents designed to make capital allocation decisions, moving beyond AI as an advisory or screening tool</li><li>Agentic capital allocation means AI agents act end-to-end: from analysis to execution, without requiring human approval on each individual decision</li><li>The deployment follows JPMorgan's multi-year AI infrastructure buildout and hundreds of documented AI use cases across the firm</li><li>As the world's most systemically important bank, JPMorgan's move sets an implicit benchmark that competitors can no longer defer addressing</li><li>Open governance questions around model auditability, SR 11-7 compliance, and fiduciary accountability are now live issues for any bank that follows suit</li></ul><h3>Why It Matters</h3><p>JPMorgan doesn't pilot quietly — when they ship agentic AI for capital allocation, they set the bar for the entire industry. Asset managers, investment arms at regional banks, and hedge funds will face immediate pressure to build comparable capabilities or explain why they're waiting. <strong>The competitive clock just started.</strong></p><p>For risk and compliance teams, this isn't abstract. Autonomous capital allocation agents sit in the direct crosshairs of model risk management frameworks (SR 11-7), fiduciary duty obligations, and emerging AI governance rules from the SEC and prudential regulators. If your bank lacks a policy for agentic decision-making, <strong>it's already behind.</strong></p>"
+    "title": "Nubank Just Handed 100M Customers an AI Banking Agent",
+    "html": "<h3>Overview</h3><p>Agentic banking just went consumer. <a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb19kLVFZYjg3WU40MTZLY0lQQjdHTnlXU1Rpd01Od1FBbzFoNzh5UjM0Yzh0UFhvNkx6ZXlVdkEySU1nTDNjNEFCUDNCbnVfWERHeVEzSFZGX3N3OEhzUDM5X1ZiZmhKUS1PYzZGMDBrdXNwTERCQlRzN1lmYWR1YXVnQ3dBTElZeVRLU2h1M1VUcVkzVkExY3FBZmVNQXc3eVJ3c0Y2Ti02Q09qR216aXRuc1FycEZ6eTE4djc4dTc0Zm8\">Nubank</a>, the digital bank serving over 100 million customers across Brazil, Mexico, and Colombia, has enabled AI agents for customers to check account balances and prepare online payments — placing it among the first major banks to deploy autonomous financial agents at consumer scale.</p><h3>The Details</h3><ul><li>Nubank has deployed AI agents in Brazil enabling customers to autonomously check account balances and prepare online payments</li><li>With approximately 100 million customers across Latin America, Nubank's deployment is one of the largest consumer-facing agentic AI rollouts in global financial services</li><li>Agents perform financial actions — not just informational responses — moving AI from Q&amp;A to transaction preparation</li><li>No additional fees disclosed; the feature appears embedded within Nubank's existing mobile app</li><li>The move puts Nubank ahead of most traditional incumbents still running agentic AI in pilots or sandboxes</li></ul><h3>Why It Matters</h3><p>When a 100 million-customer bank ships AI agents that prepare financial transactions, the debate about whether agentic banking is coming is over — it has arrived. Traditional banks with multi-year transformation timelines suddenly face a live competitive benchmark. The pressure to move from piloting to deploying autonomous finance capabilities is now real and immediate.</p><p>The compliance and risk dimensions are equally urgent. As AI agents begin preparing payments on behalf of customers, every bank needs clear frameworks: Who bears liability for an agent-initiated error? How are disputes adjudicated? What audit trail satisfies regulators? Nubank's deployment will be watched as a live experiment — and its lessons will shape how regulators worldwide approach agentic banking governance.</p>"
   },
   "startups": {
     "items": [
       {
-        "company": "Gradium",
-        "tagline": "Voice AI platform for enterprise communication and workflow automation",
-        "summary": "Paris-based Gradium extended its seed round to $100M and added NVIDIA as an investor — seven months after launch. The company is opening a San Francisco Bay Area office to accelerate US enterprise expansion.",
-        "analysis": "**NVIDIA's chip-level backing signals real hardware differentiation.** Banks and fintechs modernising contact centres should take note: voice AI optimised at the silicon layer offers the latency and accuracy that regulated financial conversations demand.",
-        "url": "https://www.cmswire.com/digital-experience/gradium-hits-100m-seed-adds-nvidia-as-investor/"
+        "company": "Cohere / Lemy",
+        "tagline": "Enterprise AI for frontline worker support, powered by Cohere",
+        "summary": "Cohere's AI is powering Lemy, a platform that gives frontline workers instant access to operational knowledge and guidance without leaving their workflow.",
+        "analysis": "**Directly relevant to banks.** Frontline AI tools for branch staff and insurance agents offer immediate ROI — Lemy's workflow-embedded approach offers a deployable model for financial institutions with large field workforces.",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTWVJYXVwY3Y1azRZWDBBSno1R0pLQlYwYUhnaWY1YWhsQTJvTmJoWnVIZTAyZjZ6cXdCOUtLYjFNYnROc053TnlDcklqaC1QdFNmYlhCYXhPd3pxdnJLYmZwVVNVTHNEQXFTeDhZMEdhdUlybEhmSGhVbUFqOVVPZUF4NHE2Vjd1Tl9obXZR"
       },
       {
-        "company": "Sierra",
-        "tagline": "Agentic AI platform for autonomous customer service and enterprise workflow resolution",
-        "summary": "Sierra's AI agents are delivering measurable productivity gains across enterprise deployments, with new reporting this week highlighting continued expansion into high-volume, judgment-intensive workflows.",
-        "analysis": "**Customer-facing agentic AI is producing verifiable ROI.** Financial institutions handling millions of routine customer queries are among the best-positioned beneficiaries — agents that resolve issues autonomously can materially reduce escalation rates and operational cost.",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMHVaVVpHa2tGdGJCN09zYTU4Q0FoSWpWWjFUNE5vSHptNWhRWWwxeXpHR01yZ3VKaU9BVWdaYmRNWVpFUUkydXZFTEFpcExnMC1rYUJ3OTRpc2xweVlIY2ZsWkpKbDVuNFV2Y3VTUlNkT05LUzJRMWNJSjdOR0tHc3Q2OXRQa2dkOVFoZE9LWnlnbFU?oc=5"
+        "company": "OpenAI Skydive",
+        "tagline": "Real-time voice control for AI-driven computer use",
+        "summary": "OpenAI's Skydive lets users direct ChatGPT by voice in real time to operate computers — enabling hands-free, conversational AI control over applications and workflows.",
+        "analysis": "**Financial professional use case.** Voice-controlled AI agents operating trading platforms, CRM systems, or compliance tools could significantly speed up workflows — particularly for advisors managing multiple applications simultaneously.",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVJCX0E1WGFkbEJzZ2pXbV9mSEJQN2ZLbHNHNmZfWmVlNWM5QnptSjV0aG1aa0ZsbEZrUjVpcDB2eFpnaGFqV1pybGNrUnZpbzhXUEpEYUpaRkMzNjBHNEVpdW1INm15WVlwYUhJamNrc2hvRTUxamN0MHdaQ0lkSk40TUh2UDdGVHZoMkNsRnBOcXFHRVhSTGJtdks4cXBqdmVFQmRaZTE0R3Ezdm5BTUJ0cmpncnNRd29GT2FPYw"
       }
     ]
   },
   "thingsToKnow": {
     "items": [
       {
-        "headline": "OpenAI rolls out GPT-5.6 after government green light — and announces 'ChatGPT Work'",
-        "source": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/963464/openai-gpt-5-6-codex-chatgpt-work",
-        "summary": "After weeks restricted to government-approved organisations during a \"limited preview,\" OpenAI received federal clearance and launched GPT-5.6 publicly. The company simultaneously announced \"ChatGPT Work,\" an enterprise-focused product targeting business deployments.",
-        "keyPoint": "**Federal review is now a real gate on frontier model access.** Banks integrating OpenAI models into regulated workflows must factor government review timelines into AI vendor roadmaps — this won't be the last model subject to a limited preview."
+        "headline": "J.P. Morgan Payments Outlines Principles for the Future of Agentic Banking",
+        "source": "FF News",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVDFsOUpmZnM1ZmszSThnSG9FR0VzNThaTlhBU0czZ0RkYnByRkVVeDZmUkh2dDZWblRVUTlnTjNNX2N3bGZnajlOcUdvSUN0M08zNXBCN2o1RDdNX2ZPUFFhWVNubWdsUG1pMUFuazJuM0poRl9KaDFHTVVjdGE2dVRrc3BCdExwWlBWLUhHYk9zRlRhNkU1eEdDNEo3WHRhRF9uaXlSOTBlcE1TLXc",
+        "summary": "J.P. Morgan Payments published a framework for how agentic AI should operate in banking — covering autonomy limits, accountability, human oversight, and security requirements. This signals J.P. Morgan's internal standards and is likely to become a de facto industry reference as banks formalize agentic AI governance.",
+        "keyPoint": "**Industry benchmark.** When JPMorgan sets agentic AI principles, other banks follow — expect this framework to shape governance norms across the sector in the months ahead."
       },
       {
-        "headline": "NatWest: Agentic AI Wealth Hyper-Scaling Against Shadow Banking Risks",
-        "source": "Seeking Alpha",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcm9Hb0Z6RmNweUY4OF9xWGNmU2xDbmV0QXVsYm10Rzk2T05PM3RzWU9Dc3c4S3drZWhqV2ZQc0Ewc1EzajYxNFE3WTRXYzdtaFkwZEFtRkFDcTFVTTNjWXlfR3BTRlZ2cXdsQkxYRmFKaW1VLVZSUTBaYjVnMlZsRlY1S0UycmpGT3Q0RmdTeWNhdVowaHp1cW85QkZ5eWFTTUtfR2tZdzdmVlVGRFE?oc=5",
-        "summary": "NatWest is scaling agentic AI in wealth management while navigating the risk that AI-powered services could accelerate customer migration toward less-regulated shadow banking alternatives — a tension banks globally are starting to confront.",
-        "keyPoint": "**Wealth AI creates a dual regulatory challenge.** Banks deploying AI wealth advisors must simultaneously model disintermediation risk — customers served well by AI agents may shift assets toward lower-cost, less-regulated platforms."
+        "headline": "How JPMorganChase, Ally, PayPal police autonomous AI agents",
+        "source": "American Banker",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWm1KamN5ZjI2U2p6Z2NsNk1YejhiSndGeF90SUZNbzJtQW93X3NOdkNKZDRRdWFsOEM1b0dZWUhhcGlUVk9sWFZQMjB0ajJ1U1FfV1I0RktoNFh1eEdaNjFBSXBCY19icWtuQmtScnZoUklyLWViWjBCaEMzUklfdi0zbS1NTkFZc0IwMHU5ZVo2anZNU1N2Yw",
+        "summary": "JPMorganChase, Ally Financial, and PayPal are actively developing governance structures to monitor and control autonomous AI agents operating in production. The piece examines how these firms establish oversight mechanisms — approval thresholds, monitoring systems, and human-in-the-loop requirements — for agents with real financial decision-making authority.",
+        "keyPoint": "**Governance is live, not theoretical.** Major US institutions have moved from discussing AI agent risk to operationalizing controls — a signal that any bank deploying agents needs production-grade oversight infrastructure now."
       },
       {
-        "headline": "An AI-Powered Flash Crash Is Coming. The Market Isn't Ready.",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczF3THF1TU0wTHZoTXNHVkFkajhnZEg1bWgwOUt3d3dzVWVBeXQtZXE4QVlWSE91SWlnTkRaWXdyYXhETXhwa0hpdEhwZk9QV0JuZlQyblR2ZGY0bHlfTnBtV0tiRDB0V3hnVk9BRkVFQzBROFl3M240TThGQnUtaF9BNmxlVWdtLUdOSzBoQjNua3I5U3hUaWRFaENpcW9lWWsw?oc=5",
-        "summary": "Market analysts warn that proliferating AI-powered autonomous trading systems create conditions for a future flash crash — correlated algorithmic reactions to market events could amplify volatility faster than human circuit-breakers can respond.",
-        "keyPoint": "**AI-driven systemic market risk is now a stress test scenario.** Risk teams at banks, prime brokers, and exchanges need AI trading agent flash-crash scenarios in their model risk inventories before regulators mandate it."
+        "headline": "OpenAI's Astra models broke into a hardened UK test network for $50",
+        "source": "PPC Land",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGYtZDdleHVMYVhDVkI3d0tUc0lxeG11NkVFeVNtX3RPaU0yVXFleXZuUDl2YXRWYi1GZ0YtcXJhaGJaUWI2ZWhLX0pHc2dhQ1JTNVp4ZHh5VXpRR2hJVy1mcTF3NmtMcWhkQ1BTZ2tXUDdBaXc1aHB4WFMzWUhUcVRyM29hZW40bW9Z",
+        "summary": "OpenAI's Astra AI models reportedly compromised a hardened UK test network for approximately $50 in compute cost — demonstrating that sophisticated AI-driven cyberattacks are now within reach of near-zero budgets. For financial institutions with critical digital infrastructure, the threat calculus has fundamentally changed.",
+        "keyPoint": "**$50 AI-powered attacks are real.** Banks need to assume that AI-augmented adversarial attacks are now cheap and sophisticated — network security postures and threat models need urgent reassessment."
       },
       {
-        "headline": "Kraken Develops AI-Powered Autonomous Trading Service as Exchange Evolves into Financial Hub",
-        "source": "Bitcoin World",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rZmN2UV9EbzJPODJtdHZzcXBCUFZ5a1h0cnp2WlFvZmR0eVR0LXhFdFJ1OHp5Q2NyZHFKVXFnWWR0ei1rSjN1eFVDUWFnTVJ1VXF1aXdOcm0xMzYyWk5lVE92WExTTFc0cUJiTXFxVDlPZw?oc=5",
-        "summary": "Crypto exchange Kraken is building an AI-powered autonomous trading service as part of its evolution from exchange to full-service financial hub, bringing algorithmic execution capabilities to retail and institutional customers.",
-        "keyPoint": "**Crypto-native firms are outpacing traditional banks in autonomous trading AI.** Unencumbered by legacy risk frameworks, exchanges like Kraken are shipping features that would take a regulated bank years to clear compliance — the competitive gap is widening."
+        "headline": "CFTC Buys Anthropic's Claude for Government via Sole-Source Carahsoft Order",
+        "source": "ExecutiveBiz",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFV4LXVVU05yeEhRUnZnaktiSk1UVkg0VkhZb1VRdVF1NFJMS1I5YzRWSVktaWJqRXJjZ1lGYm1la0JSc0k3d3RISlJmVldmWXlmUDZXbk0tT19yOHE1MUxDMlJfZjdXNktPSS1TUWx3eWxVVmc0RVF4UXBERm1EYWtZaUxBS1RYYUZZc2ctT1ZSdw",
+        "summary": "The US Commodity Futures Trading Commission acquired Anthropic's Claude AI through a sole-source government contract via Carahsoft — marking one of the first formal deployments of frontier AI within a US financial regulatory agency. Regulators are now actively operationalizing the technology they will oversee.",
+        "keyPoint": "**Regulators are users now.** The CFTC adopting Claude signals that AI is becoming standard infrastructure in financial oversight — which will accelerate the development of AI-aware supervision standards."
       },
       {
-        "headline": "Meta Introduces a Big New AI Model for the Agentic Age",
-        "source": "CNET",
-        "url": "https://www.cnet.com/tech/services-and-software/meta-muse-spark-new-ai-model-agentic/",
-        "summary": "Meta released Muse Spark 1.1, a new AI model built specifically for agentic tasks, with a public developer preview now live. The model is designed for multi-step autonomous execution rather than single-turn responses.",
-        "keyPoint": "**The major AI vendors are now competing on agentic capability, not just intelligence.** Banks evaluating AI vendor roadmaps should weight multi-agent task performance as a primary criterion — single-model benchmarks no longer tell the full story."
-      },
-      {
-        "headline": "Agentic AI targets the friction automation can't fix",
-        "source": "FinTech Global",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdExabENackhEbmRuWlBqT0J1M3Q2aHNZd2FkSkVPMEl1azE0RFVYSnBDTjM0N0tmenc2U0tGY2lPY2xYVkpTOU02ODVmWktiY0V3UHZIbVFnSzZWNU43am9hSnhEbHlTNjB3STZ0c2duUW5FdExiTG5CTkluNGp0YTJPRTMwMnJZLXlkRW14MA?oc=5",
-        "summary": "FinTech Global analysis: agentic AI is tackling judgment-heavy, multi-step financial workflows that RPA and traditional automation have consistently failed to automate — processes involving unstructured data, contextual reasoning, and dynamic decision paths.",
-        "keyPoint": "**Agentic AI picks up precisely where RPA hits its ceiling.** Banks that have maxed out RPA-driven efficiency gains now have a credible next step — but agentic deployment requires governance frameworks most institutions haven't built yet."
+        "headline": "Anthropic details safety risks of unreleased Model 7 after CEO says no current models are too risky to release",
+        "source": "Fox Business",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTHdJeE5IbWVRZGpqNTk2cE9sRmRFZTN0V2p5VGM1UzE4a1hlZXFKNk9hNUFnS0RLRzRTMjBNUEgwc0xMQU9ZSDVKNlJBT1hJNTB5M3BBcGRDelp5R0IwSDVoMnNTSnJfX0lfUENrc2pHdVBxb3pGaUlNQW5TMENDLVEtSEtTUFVwQUFtRTJKNU9uM0VjN1hzSVpscm1Gb2YzRjE3TlNDdXpHVVIwOHYwNGwwQjlPV0VoWVN0TF8xRWdtaEdZelZVdTJWYWd2WS1WM2fSAdcBQVVfeXFMT2NTSC1OVVpGQlZidVVRRHdGdzBuV3Z4S2swUmswSjJIWm9TM3dRUFZVMWtmTzlDZDU4ZE5Odm9ndGU1NmtkeEZ6cHJ0YVlBbkIzeVZkM2pkRHJXSmZoODM4WmZCQ29xN3FRUE5NVXlPeEZzVWxwMDV3ODlKTFFsMUdzTmRrSnVQWm91dktXRXNaN2lOVWNMRkdZbXNtZ2FqLTVkMnlYWjBodTJuVTluOGJjLWstNkpWS01HQ1lOYWRfS3ZWeFVqM0x3TmlkNk10QzRKVi1IcFk",
+        "summary": "Anthropic disclosed the safety risk profile of its unreleased Model 7 — a transparency move made alongside CEO commentary that current models don't yet cross an unacceptable risk threshold. The disclosure raises questions about frontier AI capabilities and what safety guardrails banks should demand from AI vendors.",
+        "keyPoint": "**Demand model risk transparency.** Banks adopting enterprise AI should require safety disclosures from vendors — model transparency is becoming a procurement requirement, not an optional assurance."
       }
     ]
-  }
+  },
+  "generatedAt": "2026-12-14T23:03:00.000Z"
 }
